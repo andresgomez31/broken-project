@@ -21,7 +21,7 @@ const products = [
         category: "Monitores",
         price: 450, 
         description: "Colores reales, refresco de 144hz.",
-        image: "/img/monitor-404.jpg" 
+        image: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgearopen.com%2Fwp-content%2Fuploads%2F2021%2F08%2F2020_LG_UltraFine.jpg&f=1&nofb=1&ipt=60f5c6886ba729a6888c8891abd2ed9bb267c3e4d75d7c9f15ddfe75c90dcf9a" 
     },
     { 
         id: 3, 
