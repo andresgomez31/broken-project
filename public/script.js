@@ -2,8 +2,6 @@
 let cartTotal = 0;
 let productsData = [];
 
-console.log("DEBUG: API Key interna", "sk_test_51MzQ2..."); 
-
 document.addEventListener('DOMContentLoaded', () => {
     fetchProducts();
     
