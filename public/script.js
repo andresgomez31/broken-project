@@ -48,10 +48,10 @@ function renderProducts(products) {
 
 // Función global para el onclick inline
 window.addToCart = (price) => {
-    
-    console.log(`Agregando ${price} al carrito...`);
+    prc = Number(price)
+    console.log(`Agregando ${prc} al carrito...`);
 
-    cartTotal = cartTotal + price; 
+    cartTotal = cartTotal + prc; 
     
     // Actualizar UI
     document.getElementById('cart-total').textContent = cartTotal;
@@ -63,7 +63,7 @@ window.addToCart = (price) => {
 };
 
 function filterProducts(e) {
-    const term = e.target.value;
+    const term = toLowerCase(e.target.value);
 
     const filtered = productsData.filter(p => p.name.includes(term));
     
